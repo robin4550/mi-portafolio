@@ -391,3 +391,69 @@ RESPONSIVE
 @media(prefers-reduced-motion:reduce){
     *{transition:none !important;scroll-behavior:auto !important}
 }
+
+/*==========================
+SOBRE MÍ (mismo fondo que la portada, texto centrado)
+==========================*/
+.about{
+    min-height:calc(100vh - 84px);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:80px 6vw;
+    background:
+        linear-gradient(rgba(7,8,23,.92),rgba(7,8,23,.84)),
+        url("../assets/img/fondo.jpg") center/cover no-repeat;
+}
+
+.about-box{max-width:760px}
+
+.about-box small{
+    display:block;
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:3px;
+    color:var(--muted);
+    margin-bottom:10px;
+}
+
+.about-box h1{
+    font-size:clamp(34px,5vw,54px);
+    font-weight:700;
+    line-height:1.1;
+    margin-bottom:12px;
+}
+
+.about-box .lead{
+    font-size:clamp(18px,2.2vw,22px);
+    font-weight:500;
+    color:var(--p);
+    margin-bottom:26px;
+}
+
+.about-box hr{
+    width:80px;
+    height:3px;
+    border:0;
+    border-radius:3px;
+    background:var(--p);
+    margin:0 auto 28px;
+}
+
+.about-box p{
+    font-size:17px;
+    line-height:1.85;
+    color:#D3D6EA;
+    margin-bottom:18px;
+}
+
+.about-box .tags{justify-content:center;margin:30px 0 34px}
+
+.about-box .buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+.btn.outline{
+    background:transparent;
+    border:2px solid var(--text);
+}
+.btn.outline:hover{background:var(--p);border-color:var(--p)}
