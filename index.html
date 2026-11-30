@@ -16,38 +16,31 @@
 <body>
 
     <!-- ================= NAVBAR ================= -->
-
     <header>
-
         <nav class="navbar">
 
-            <div class="logo">
-                Robinson Rodríguez
-            </div>
+            <div class="logo">Robinson Rodríguez</div>
 
             <ul class="menu">
-
-                <li><a href="index.html">Inicio</a></li>
-
+                <li><a href="index.html" class="active">Inicio</a></li>
                 <li><a href="sobre-mi.html">Sobre mí</a></li>
-
                 <li><a href="proyectos.html">Proyectos</a></li>
-
                 <li><a href="contacto.html">Contacto</a></li>
-
             </ul>
 
-        </nav>
+            <a href="assets/cv/Robinson_Rodriguez_CV.pdf" class="btn-pill" target="_blank">
+                ⬇ Descargar CV
+            </a>
 
+        </nav>
     </header>
 
     <!-- ================= HERO ================= -->
-
-    <section class="hero">
+    <main class="hero">
 
         <div class="hero-text">
 
-            <h3>👋 Hola, soy</h3>
+            <h3>👋 HOLA, SOY</h3>
 
             <h1>Robinson Rodríguez</h1>
 
@@ -58,31 +51,23 @@
                 bases de datos y desarrollo web.
             </p>
 
-            <div class="buttons">
-
-                <a href="assets/cv/Robinson_Rodriguez_CV.pdf" class="btn azul" target="_blank">
-                    📄 Descargar CV
-                </a>
-
-                <a href="https://github.com/robin4550" target="_blank" class="btn oscuro">
-                    GitHub
-                </a>
-
-                <a href="https://www.linkedin.com/in/robinson-rodriguez-547049170/" target="_blank" class="btn oscuro">
-                    LinkedIn
-                </a>
-
+            <div class="social">
+                <a href="https://github.com/robin4550" target="_blank" class="circle active" aria-label="GitHub" title="GitHub">&lt;/&gt;</a>
+                <a href="https://www.linkedin.com/in/robinson-rodriguez-547049170/" target="_blank" class="circle" aria-label="LinkedIn" title="LinkedIn">in</a>
             </div>
 
         </div>
 
-        <div class="hero-image">
-
-            <img src="assets/img/perfil.jpg" alt="Robinson Rodríguez">
-
+        <div class="hero-visual">
+            <div class="burst"></div>
+            <img src="assets/img/perfil.png" alt="Robinson Rodríguez" class="hero-photo">
         </div>
 
-    </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Robinson Rodríguez · Estudiante de Ingeniería de Software</p>
+    </footer>
 
     <script src="js/script.js"></script>
 
