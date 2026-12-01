@@ -511,3 +511,13 @@ CONTACTO (misma base que Sobre mí)
 }
 
 .about-box .social{justify-content:center}
+```css
+/* Logo RS en navbar */
+.logo-img {
+    height: 65px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+```
